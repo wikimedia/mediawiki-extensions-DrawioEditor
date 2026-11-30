@@ -17,6 +17,7 @@
 			}
 		},
 		"DrawioEditor": {
+			"AllowedFilenameChars": [],
 			"InspectorPluginModules": []
 		},
 		"PDFCreator": {
