@@ -12,6 +12,7 @@ use MediaWiki\MediaWikiServices;
 use MediaWiki\Message\Message;
 use MediaWiki\Parser\Parser;
 use MediaWiki\Parser\PPFrame;
+use MediaWiki\Registration\ExtensionRegistry;
 use MediaWiki\Title\Title;
 
 class DrawioEditor {
@@ -138,7 +139,8 @@ class DrawioEditor {
 			$opt_max_width = 'chart';
 		}
 
-		$name = wfStripIllegalFilenameChars( $name );
+		$sanitizer = new FilenameSanitizer( $this->config, ExtensionRegistry::getInstance() );
+		$name = $sanitizer->sanitize( $name );
 		$dispname = htmlspecialchars( $name, ENT_QUOTES );
 
 		if ( $opt_alt ) {
