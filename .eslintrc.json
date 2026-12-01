@@ -17,6 +17,7 @@
 		"es-x/no-array-prototype-includes": "off",
 		"es-x/no-async-functions": "off",
 		"es-x/no-optional-chaining": "off",
+		"es-x/no-regexp-unicode-property-escapes": "off",
 		"max-len": "off",
 		"no-alert": "off",
 		"no-implicit-globals": "off",
