@@ -1,10 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Ashay vb"
+			"Ashay vb",
+			"Srf123"
 		]
 	},
-	"drawioeditor-usage": "ಡ್ರಾವಿಯೋ ಟ್ಯಾಗ್‌ನೊಂದಿಗೆ ಬಳಸಲಾಗಿದೆ",
-	"drawioeditor-ve-drawio-title": "Draw.io ರೇಖಾಚಿತ್ರ",
+	"drawioeditor-usage": "draw.io ಟ್ಯಾಗ್‌ನೊಂದಿಗೆ ಬಳಸಲಾಗಿದೆ",
+	"drawioeditor-ve-drawio-title": "draw.io ರೇಖಾಚಿತ್ರ",
 	"drawioeditor-ve-drawio-tag-name": "ಹೆಸರು"
 }
