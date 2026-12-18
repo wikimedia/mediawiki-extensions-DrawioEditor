@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"drawioeditor-ve-drawio-tag-name": "ناں",
-	"drawioeditor-details": "تفصیلاں"
+	"drawioeditor-details": "تفصیلاں",
+	"drawioeditor-desc": "draw.io فلو چارٹ بݨاوݨ تے ان لائن ترمیم"
 }
